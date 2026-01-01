@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+}
+
+.logo{
+    justify-items: center;        
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+.nav{
+
+    justify-items: center;
+    border-width: 2px;
+    border-top: solid black 3px;
+    border-bottom: solid black 3px;
+    padding: 20px;
+
+}
+.firstclass{
+align-items: center;
+font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+    img {
+  display: block;
+  margin: auto;
+  height: 200px;
+}
+
